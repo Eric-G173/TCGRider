@@ -20,7 +20,7 @@
     "@tcgdex/sdk": "^2.9.0",
     "concurrently": "^10.0.4",
     "electron": "^45.6.1",
-    "electron-builder": "^26.15.2",
+    "electron-builder": "^26.18.0",
     "sharp": "^0.35.5",
     "wait-on": "^9.5.1"
   },
